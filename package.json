@@ -1,0 +1,9 @@
+{
+  "name": "sample-project",
+  "version": "1.0.0",
+  "description": "A small sample project demonstrating Node's built-in test runner.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
